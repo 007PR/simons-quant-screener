@@ -1270,6 +1270,11 @@
       "date": "2026-12-09",
       "strategy_return_pct": -0.3,
       "market_return_pct": 0.84
+    },
+    {
+      "date": "2026-12-10",
+      "strategy_return_pct": 0.56,
+      "market_return_pct": 0.89
     }
   ],
   "strategy_equity": [
@@ -1527,7 +1532,8 @@
     1946210.19,
     1965088.43,
     1986311.39,
-    1980352.46
+    1980352.46,
+    1991442.43
   ],
   "market_equity": [
     1000000,
@@ -1784,8 +1790,9 @@
     1782039.19,
     1794691.67,
     1786436.09,
-    1801442.15
+    1801442.15,
+    1817474.99
   ],
-  "total_strategy_return_pct": 98.04,
-  "total_market_return_pct": 80.14
+  "total_strategy_return_pct": 99.14,
+  "total_market_return_pct": 81.75
 }
