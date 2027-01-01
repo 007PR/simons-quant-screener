@@ -1,0 +1,202 @@
+[
+  {
+    "symbol": "BAJFINANCE",
+    "composite_score": 0.73,
+    "active_signals": 10,
+    "last_price": 6809,
+    "change_1d": -1.36,
+    "change_5d": 2.01
+  },
+  {
+    "symbol": "HINDUNILVR",
+    "composite_score": 0.722,
+    "active_signals": 9,
+    "last_price": 2397,
+    "change_1d": 0.15,
+    "change_5d": 4.25
+  },
+  {
+    "symbol": "NESTLEIND",
+    "composite_score": 0.714,
+    "active_signals": 9,
+    "last_price": 2221,
+    "change_1d": -0.32,
+    "change_5d": -1.14
+  },
+  {
+    "symbol": "INFY",
+    "composite_score": 0.708,
+    "active_signals": 10,
+    "last_price": 1577,
+    "change_1d": 2.88,
+    "change_5d": 6.36
+  },
+  {
+    "symbol": "MARUTI",
+    "composite_score": 0.694,
+    "active_signals": 7,
+    "last_price": 11228,
+    "change_1d": 2.05,
+    "change_5d": 5.68
+  },
+  {
+    "symbol": "NTPC",
+    "composite_score": 0.676,
+    "active_signals": 7,
+    "last_price": 369,
+    "change_1d": 3.56,
+    "change_5d": 8.77
+  },
+  {
+    "symbol": "TCS",
+    "composite_score": 0.651,
+    "active_signals": 8,
+    "last_price": 3932,
+    "change_1d": 3.84,
+    "change_5d": 4.28
+  },
+  {
+    "symbol": "TITAN",
+    "composite_score": 0.626,
+    "active_signals": 8,
+    "last_price": 3293,
+    "change_1d": 1.05,
+    "change_5d": 2.39
+  },
+  {
+    "symbol": "HDFCBANK",
+    "composite_score": 0.624,
+    "active_signals": 7,
+    "last_price": 1725,
+    "change_1d": 1.96,
+    "change_5d": 2.48
+  },
+  {
+    "symbol": "ASIANPAINT",
+    "composite_score": 0.617,
+    "active_signals": 9,
+    "last_price": 2292,
+    "change_1d": 0.08,
+    "change_5d": 2.36
+  },
+  {
+    "symbol": "BHARTIARTL",
+    "composite_score": 0.584,
+    "active_signals": 9,
+    "last_price": 1664,
+    "change_1d": 1.97,
+    "change_5d": 8.63
+  },
+  {
+    "symbol": "LT",
+    "composite_score": 0.584,
+    "active_signals": 9,
+    "last_price": 3561,
+    "change_1d": 0.29,
+    "change_5d": 7.69
+  },
+  {
+    "symbol": "KOTAKBANK",
+    "composite_score": 0.559,
+    "active_signals": 10,
+    "last_price": 1775,
+    "change_1d": 1.18,
+    "change_5d": 5.21
+  },
+  {
+    "symbol": "SBIN",
+    "composite_score": 0.558,
+    "active_signals": 10,
+    "last_price": 816,
+    "change_1d": -2.2,
+    "change_5d": 2.53
+  },
+  {
+    "symbol": "WIPRO",
+    "composite_score": 0.558,
+    "active_signals": 7,
+    "last_price": 321,
+    "change_1d": 3.13,
+    "change_5d": -4.2
+  },
+  {
+    "symbol": "AXISBANK",
+    "composite_score": 0.556,
+    "active_signals": 9,
+    "last_price": 1129,
+    "change_1d": 2.09,
+    "change_5d": 8.95
+  },
+  {
+    "symbol": "SUNPHARMA",
+    "composite_score": 0.543,
+    "active_signals": 10,
+    "last_price": 1801,
+    "change_1d": -0.55,
+    "change_5d": 7.16
+  },
+  {
+    "symbol": "ICICIBANK",
+    "composite_score": 0.53,
+    "active_signals": 6,
+    "last_price": 1203,
+    "change_1d": 2.25,
+    "change_5d": 0.8
+  },
+  {
+    "symbol": "HCLTECH",
+    "composite_score": 0.525,
+    "active_signals": 8,
+    "last_price": 1693,
+    "change_1d": 3.28,
+    "change_5d": 3.44
+  },
+  {
+    "symbol": "ITC",
+    "composite_score": 0.519,
+    "active_signals": 7,
+    "last_price": 456,
+    "change_1d": -1.14,
+    "change_5d": -2.5
+  },
+  {
+    "symbol": "POWERGRID",
+    "composite_score": 0.488,
+    "active_signals": 7,
+    "last_price": 364,
+    "change_1d": 4.48,
+    "change_5d": -0.34
+  },
+  {
+    "symbol": "TATAMOTORS",
+    "composite_score": 0.47,
+    "active_signals": 6,
+    "last_price": 823,
+    "change_1d": -5.21,
+    "change_5d": -7.97
+  },
+  {
+    "symbol": "RELIANCE",
+    "composite_score": 0.467,
+    "active_signals": 6,
+    "last_price": 1276,
+    "change_1d": 7.66,
+    "change_5d": 11.23
+  },
+  {
+    "symbol": "ULTRACEMCO",
+    "composite_score": 0.465,
+    "active_signals": 10,
+    "last_price": 11479,
+    "change_1d": -1.19,
+    "change_5d": 1.53
+  },
+  {
+    "symbol": "DMART",
+    "composite_score": 0.453,
+    "active_signals": 7,
+    "last_price": 3725,
+    "change_1d": 2.77,
+    "change_5d": -0.6
+  }
+]
